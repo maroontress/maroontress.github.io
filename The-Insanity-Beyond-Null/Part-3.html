@@ -188,7 +188,7 @@ printValue(nil)
 no value
 </code></pre>
 <blockquote>
-<p><a href="https://repl.it/@maroontress/Example-usage-of-optional-and-switch-1">Run</a></p>
+<p><a href="https://swiftfiddle.com/3aja2nzmgbfqhem3wizwbcuo5i">Run</a></p>
 </blockquote>
 <p>Also, you can use a tuple for <code>switch</code> to check several values as once:</p>
 <pre><code class="language-swift">func printValues(_ maybeInt1: Int?, _ maybeInt2: Int?) {
@@ -212,7 +212,7 @@ one of the values is nil.
 one of the values is nil.
 </code></pre>
 <blockquote>
-<p><a href="https://repl.it/@maroontress/Example-usage-of-optional-and-switch-2">Run</a></p>
+<p><a href="https://swiftfiddle.com/ml62z5444bhhjdtvbs2u5afwji">Run</a></p>
 </blockquote>
 <h3>Consistency of option types in the standard library</h3>
 <p>The option type in Swift is much better than <code>Optional&lt;T&gt;</code> in Java and nullable
@@ -651,14 +651,14 @@ these requirements.</p>
 <pre><code class="language-c++">auto n = length(&quot;hello&quot;);
 </code></pre>
 <blockquote>
-<p><a href="https://replit.com/@maroontress/Example-usage-of-notnull-1#main.cpp">Run</a></p>
+<p><a href="https://godbolt.org/#g:!((g:!((g:!((h:codeEditor,i:(filename:'1',fontScale:14,fontUsePx:'0',j:1,lang:c%2B%2B,selection:(endColumn:24,endLineNumber:3,positionColumn:24,positionLineNumber:3,selectionStartColumn:24,selectionStartLineNumber:3,startColumn:24,startLineNumber:3),source:'%23include+%3Ciostream%3E%0A%23include+%3Ccstring%3E%0A%23include+%3Cgsl/pointers%3E%0A%0Astd::size_t%0Alength(gsl::not_null%3Cconst+char+*%3E+s)%0A%7B%0A++++return+std::strlen(s)%3B%0A%7D%0A%0Aint%0Amain()%0A%7B%0A++++auto+n+%3D+length(%22hello%22)%3B%0A++++std::cout+%3C%3C+n+%3C%3C+std::endl%3B%0A%7D%0A'),l:'5',n:'0',o:'C%2B%2B+source+%231',t:'0')),k:50,l:'4',n:'0',o:'',s:0,t:'0'),(g:!((g:!((h:compiler,i:(compiler:g162,filters:(b:'0',binary:'1',binaryObject:'1',commentOnly:'0',debugCalls:'1',demangle:'0',directives:'0',execute:'1',intel:'0',libraryCode:'0',trim:'1',verboseDemangling:'0'),flagsViewOpen:'1',fontScale:14,fontUsePx:'0',j:1,lang:c%2B%2B,libs:!((name:gsl,ver:trunk)),options:'',overrides:!(),selection:(endColumn:1,endLineNumber:1,positionColumn:1,positionLineNumber:1,selectionStartColumn:1,selectionStartLineNumber:1,startColumn:1,startLineNumber:1),source:1),l:'5',n:'0',o:'+x86-64+gcc+16.2+(Editor+%231)',t:'0')),k:50,l:'4',m:50,n:'0',o:'',s:0,t:'0'),(g:!((h:executor,i:(argsPanelShown:'1',compilationPanelShown:'0',compiler:g162,compilerName:'',compilerOutShown:'0',execArgs:'',execStdin:'',fontScale:14,fontUsePx:'0',j:1,lang:c%2B%2B,libs:!((name:gsl,ver:trunk)),options:'',overrides:!(),runtimeTools:!(),source:1,stdinPanelShown:'1',wrap:'1'),l:'5',n:'0',o:'Executor+x86-64+gcc+16.2+(C%2B%2B,+Editor+%231)',t:'0')),header:(),l:'4',m:50,n:'0',o:'',s:0,t:'0')),k:50,l:'3',n:'0',o:'',t:'0')),l:'2',n:'0',o:'',t:'0')),version:4">Run</a></p>
 </blockquote>
 <p>However, a call that takes a null pointer constant as an argument results in a
 compile error:</p>
 <pre><code class="language-c++">auto n = length(nullptr);
 </code></pre>
 <blockquote>
-<p><a href="https://replit.com/@maroontress/Example-usage-of-notnull-2#main.cpp">Compile</a></p>
+<p><a href="https://godbolt.org/#g:!((g:!((g:!((h:codeEditor,i:(filename:'1',fontScale:14,fontUsePx:'0',j:1,lang:c%2B%2B,selection:(endColumn:24,endLineNumber:3,positionColumn:24,positionLineNumber:3,selectionStartColumn:24,selectionStartLineNumber:3,startColumn:24,startLineNumber:3),source:'%23include+%3Ciostream%3E%0A%23include+%3Ccstring%3E%0A%23include+%3Cgsl/pointers%3E%0A%0Astd::size_t%0Alength(gsl::not_null%3Cconst+char+*%3E+s)%0A%7B%0A++++return+std::strlen(s)%3B%0A%7D%0A%0Aint%0Amain()%0A%7B%0A++++auto+n+%3D+length(nullptr)%3B%0A++++std::cout+%3C%3C+n+%3C%3C+std::endl%3B%0A%7D%0A'),l:'5',n:'0',o:'C%2B%2B+source+%231',t:'0')),k:50,l:'4',n:'0',o:'',s:0,t:'0'),(g:!((g:!((h:compiler,i:(compiler:g162,filters:(b:'0',binary:'1',binaryObject:'1',commentOnly:'0',debugCalls:'1',demangle:'0',directives:'0',execute:'1',intel:'0',libraryCode:'0',trim:'1',verboseDemangling:'0'),flagsViewOpen:'1',fontScale:14,fontUsePx:'0',j:1,lang:c%2B%2B,libs:!((name:gsl,ver:trunk)),options:'',overrides:!(),selection:(endColumn:1,endLineNumber:1,positionColumn:1,positionLineNumber:1,selectionStartColumn:1,selectionStartLineNumber:1,startColumn:1,startLineNumber:1),source:1),l:'5',n:'0',o:'+x86-64+gcc+16.2+(Editor+%231)',t:'0')),k:50,l:'4',m:50,n:'0',o:'',s:0,t:'0'),(g:!((h:executor,i:(argsPanelShown:'1',compilationPanelShown:'0',compiler:g162,compilerName:'',compilerOutShown:'0',execArgs:'',execStdin:'',fontScale:14,fontUsePx:'0',j:1,lang:c%2B%2B,libs:!((name:gsl,ver:trunk)),options:'',overrides:!(),runtimeTools:!(),source:1,stdinPanelShown:'1',wrap:'1'),l:'5',n:'0',o:'Executor+x86-64+gcc+16.2+(C%2B%2B,+Editor+%231)',t:'0')),header:(),l:'4',m:50,n:'0',o:'',s:0,t:'0')),k:50,l:'3',n:'0',o:'',t:'0')),l:'2',n:'0',o:'',t:'0')),version:4">Compile</a></p>
 </blockquote>
 <p>At runtime, the constructor of <code>gsl::not_null&lt;T&gt;</code> with a value of type <code>T</code>
 calls <code>std::terminate()</code> to exit if the value is equal to null. It ensures that
