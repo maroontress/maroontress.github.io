@@ -38,9 +38,9 @@
 <a href="https://nuget.org/">NuGet.org</a> and provides a list containing NuGet packages released by a
 specified organization.</p>
 <h2>Get started</h2>
-<p>NugetScraper is available as a Maven package.
-To add a dependency on NugetScraper in your build,
-specify the custom repository and dependency as follows:</p>
+<p>NugetScraper is available as a Maven package. To add a dependency on
+NugetScraper in your build, specify the custom repository and dependency as
+follows:</p>
 <h3>Gradle</h3>
 <pre><code class="language-groovy">repositories {
     ⋮
@@ -52,7 +52,7 @@ specify the custom repository and dependency as follows:</p>
 ⋮
 dependencies {
     ⋮
-    implementation 'com.maroontress:nuget-scraper:1.0.0'
+    implementation 'com.maroontress:nuget-scraper:1.1.1'
     ⋮
 }
 </code></pre>
@@ -74,7 +74,7 @@ dependencies {
     &lt;dependency&gt;
       &lt;groupId&gt;com.maroontress&lt;/groupId&gt;
       &lt;artifactId&gt;nuget-scraper&lt;/artifactId&gt;
-      &lt;version&gt;1.0.0&lt;/version&gt;
+      &lt;version&gt;1.1.1&lt;/version&gt;
     &lt;/dependency&gt;
     ⋮
   &lt;/dependencies&gt;
@@ -83,7 +83,7 @@ dependencies {
 </code></pre>
 <h2>Example</h2>
 <p><a href="https://github.com/maroontress/NugetScraper/blob/main/src/test/java/com/example/Demo.java">A typical usage example</a> would be as follows:</p>
-<pre><code class="language-java">...
+<pre><code class="language-java">⋮
 public final class Demo {
 
     public static void run(String organizationName)
@@ -151,9 +151,7 @@ System.Security.Cryptography.Cng:1539977932
 The next page URL: https://www.nuget.org/profiles/Microsoft?page=2
 </code></pre>
 <p>Note that each number represents the total downloads at that time.</p>
-<blockquote>
-<p><a href="https://replit.com/@maroontress/NugetScraper-example#src/main/java/Demo.java">Run Example</a></p>
-</blockquote>
+<p><a href="https://codespaces.new/maroontress/NugetScraperDemo?quickstart=1"><img src="https://github.com/codespaces/badge.svg" alt="Open in GitHub Codespaces"></a></p>
 <blockquote>
 <p>🚧 The structure of the HTML that <code>nuget.org</code> generates is subject to change.
 This parser will follow such changes in future releases.</p>
